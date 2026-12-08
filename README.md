@@ -87,11 +87,14 @@ src/
    ```bash
    npm install
    ```
-3. Jalankan server pengembangan:
+3. pasang taildwind:
+   ```bash
+   npm install tailwindcss @tailwindcss/vite
+   ```
+4. Jalankan server pengembangan:
    ```bash
    npm run dev
    ```
-
 ---
 
 ## Pengembang
